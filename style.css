@@ -1,0 +1,190 @@
+.fondoin {
+    background-image: url(jonjonesback.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center 12%;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.tituloprin {
+    font-size: 90px;
+    font-family: Impact, Haettenschweiler, sans-serif;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.titulosub {
+    font-size: 35px;
+    font-family: Georgia, 'Times New Roman', serif;
+    margin-bottom: 20px;
+}
+
+.descripcion {
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.botoncitoprin {
+    background-color: #d00000;
+    color: white;
+    border: 2px solid #d00000;
+    border-radius: 8px;
+    padding: 15px 40px;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.botoncitoprin:hover {
+    background-color: transparent;
+    color: #ff3333;
+    cursor: pointer;
+}
+
+
+.fondocues {
+    background: url(jonjonespat.jpg) no-repeat center/cover fixed;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+.fondocues>h1 {
+    text-align: center;
+    color: #f9d949;
+    font-family: Impact, sans-serif;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.fondocues form {
+    max-width: 700px;
+    margin: 0 auto;
+    background: rgba(18, 18, 20, 0.9);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.fondocues fieldset {
+    border: 1px solid #444;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+.fondocues legend {
+    background: #d00000;
+    color: white;
+    padding: 2px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.fondocues input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    background: #121214;
+    color: white;
+    border: 1px solid #555;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
+.fondocues label {
+    line-height: 2;
+    cursor: pointer;
+}
+
+.fondocues input[type="radio"] {
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+#btnEnv,
+#btnRes {
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-right: 10px;
+    background: #d00000;
+    color: white;
+}
+
+#btnEnv:hover,
+#btnRes:hover {
+    background: #6d0606b6;
+    cursor: pointer;
+}
+
+.fondofin {
+    background-image: url(jonjonessincero.jpg);
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+
+}
+
+.titulofin {
+    font-size: 90px;
+    font-family: Impact, Haettenschweiler, sans-serif;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.saludo {
+    font-size: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 40px;
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+}
+
+#botonfinal {
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-right: 10px;
+    color: white;
+    background-color: rgba(88, 85, 85, 0.507);
+    text-decoration: none;
+}
+
+#botonfinal:hover {
+    background-color: #444;
+    cursor: pointer;
+    color: black;
+}
+
+.resultadodo {
+    width: 220px;
+    margin: 20px auto;
+    background-color: rgb(3, 3, 3);
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+}
+
+.leyendaclase {
+    padding: 0 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
